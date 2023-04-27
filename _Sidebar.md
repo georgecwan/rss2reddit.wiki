@@ -6,6 +6,6 @@
 * [V1.0.0](https://github.com/GcWan/rss-to-subreddit/wiki/V1.0.0-Usage-Instructions)
 
 
-## ConfigDocumentation
-- V2
-- V1
+## Config Documentation
+- [V2](https://github.com/GcWan/rss-to-subreddit/wiki/V2-Config-Documentation)
+- [V1](https://github.com/GcWan/rss-to-subreddit/wiki/V1-Config-Documentation)

@@ -7,5 +7,5 @@ Welcome to the RSS-to-Subreddit wiki!
 
 
 ## Config Documentation
-- V2
-- V1
+- [V2](https://github.com/GcWan/rss-to-subreddit/wiki/V2-Config-Documentation)
+- [V1](https://github.com/GcWan/rss-to-subreddit/wiki/V1-Config-Documentation)
