@@ -2,7 +2,7 @@
 The `config.yaml` file is used to store configuration options for this project. This file is in YAML format and contains two sections: `Credentials` and `Subreddits`. You can find a `config.yaml` file to edit in the root directory of the unzipped project folder.
 
 ## Format:
-```
+```yaml
 ---
 # Credentials
 user: my_username

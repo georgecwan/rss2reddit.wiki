@@ -1,5 +1,5 @@
 ## Format:
-```
+```yaml
 ---
 # Subreddits
 - name: mysubreddit1
