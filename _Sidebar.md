@@ -1,4 +1,4 @@
-# [RSS to Subreddit](https://github.com/GcWan/rss-to-subreddit/wiki)
+# [[RSS2Reddit Wiki| Home]]
 
 ## Usage Instructions
 * [[V2.0.0 | V2.0.0 Usage Instructions]]
