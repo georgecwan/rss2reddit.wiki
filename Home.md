@@ -1,4 +1,4 @@
-Welcome to the RSS-to-Subreddit wiki!
+Welcome to the RSS2Reddit wiki!
 
 ## Usage Instructions
 * [[V2.0.0 | V2.0.0 Usage Instructions]]
