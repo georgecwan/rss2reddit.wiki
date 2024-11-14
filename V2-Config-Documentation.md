@@ -1,6 +1,6 @@
 # Configuration File Documentation
 
-This document provides an overview of the configuration options available in the `config.yaml` file.
+This document provides an overview of the configuration options available in the `config.yaml` file. The `config.yaml` file contains two document ts within it, referred to as "Subreddits" and "Credentials" below.
 
 ## Table of Contents
 - [Subreddits](#subreddits)
@@ -12,23 +12,25 @@ This document provides an overview of the configuration options available in the
 The `subreddits` section allows you to configure multiple subreddits, each with its own set of RSS feeds. Each subreddit has the following fields:
 
 ```yaml
-subreddits:
-  - name: "mysubreddit1"
-    rss_feeds:
-      - urls:
-          - "https://example.com/feed1.rss"
-          - "https://example.com/feed2.rss"
-        check_interval: 60
-        flair: "Flair"
-      - urls:
-          - "https://example.com/feed3.rss"
-        check_interval: 120
-  - name: "mysubreddit2"
-    rss_feeds:
-      - urls:
-          - "https://example.com/feed4.rss"
-          - "https://example.com/feed5.rss"
-        check_interval: 180
+---
+# Subreddits
+- name: mysubreddit1
+  rss_feeds:
+    - urls:
+        - https://example.com/feed1.rss
+        - https://example.com/feed2.rss
+      check_interval: 3600
+      flair: Flair
+    - urls:
+        - https://example.com/feed3.rss
+      check_interval: 7200
+- name: mysubreddit2
+  rss_feeds:
+    - urls:
+        - https://example.com/feed4.rss
+        - https://example.com/feed5.rss
+      check_interval: 14400
+...
 ```
 
 ### Fields:
@@ -94,3 +96,7 @@ password: password
 client_id: client_id
 client_secret: client_secret
 ```
+
+***
+
+***
