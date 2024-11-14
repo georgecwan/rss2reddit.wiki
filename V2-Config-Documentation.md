@@ -1,5 +1,3 @@
-# V2 Config Documentation
-
 This document provides an overview of the configuration options available in the `config.yaml` file. The `config.yaml` file contains two documents, "Subreddits" and "Credentials".
 
 ## Table of Contents
