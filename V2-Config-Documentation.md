@@ -1,8 +1,3 @@
-When dealing with more complex YAML configurations, such as nested lists and dictionaries, it's important to structure your documentation in a way that makes the hierarchy of the fields clear. In your case, the configuration involves subreddits, RSS feeds, and credentials, with nested fields like `urls`, `check_interval`, and `flair`.
-
-Here’s an example of how you can document this configuration using a simple Markdown format for your GitHub wiki:
-
-```markdown
 # Configuration File Documentation
 
 This document provides an overview of the configuration options available in the `config.yaml` file.
