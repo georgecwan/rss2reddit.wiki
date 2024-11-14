@@ -1,6 +1,6 @@
 # Configuration File Documentation
 
-This document provides an overview of the configuration options available in the `config.yaml` file. The `config.yaml` file contains two documents within it, referred to as "Subreddits" and "Credentials" below.
+This document provides an overview of the configuration options available in the `config.yaml` file. The `config.yaml` file contains two documents, "Subreddits" and "Credentials".
 
 ## Table of Contents
 - [Subreddits](#subreddits)
@@ -49,21 +49,22 @@ For `mysubreddit2`, there is one RSS feed that checks two URLs (`feed4.rss`, `fe
 
 ## Credentials
 
-The `credentials` section contains authentication details for accessing external services.
+The `credentials` section contains authentication details for accessing the Reddit API.
 
 ```yaml
-credentials:
-  user: "username"
-  password: "password"
-  client_id: "client_id"
-  client_secret: "client_secret"
+---
+# Credentials
+user: username
+password: password
+client_id: client_id
+client_secret: client_secret
 ```
 
 ### Fields:
-- **`user`**: The username for authentication.
-- **`password`**: The password for authentication.
-- **`client_id`**: The client ID for API access.
-- **`client_secret`**: The client secret for API access.
+- **`user`**: The username of the Reddit account.
+- **`password`**: The password of the Reddit account.
+- **`client_id`**: The client ID of the registered Reddit application.
+- **`client_secret`**: The client secret of the registered Reddit application.
 
 ## Example Configuration
 
