@@ -1,6 +1,6 @@
 # Configuration File Documentation
 
-This document provides an overview of the configuration options available in the `config.yaml` file. The `config.yaml` file contains two document ts within it, referred to as "Subreddits" and "Credentials" below.
+This document provides an overview of the configuration options available in the `config.yaml` file. The `config.yaml` file contains two documents within it, referred to as "Subreddits" and "Credentials" below.
 
 ## Table of Contents
 - [Subreddits](#subreddits)
