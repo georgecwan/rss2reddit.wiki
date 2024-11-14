@@ -1,4 +1,4 @@
-# Configuration File Documentation
+# V2 Config Documentation
 
 This document provides an overview of the configuration options available in the `config.yaml` file. The `config.yaml` file contains two documents, "Subreddits" and "Credentials".
 
@@ -37,7 +37,7 @@ The `subreddits` section allows you to configure multiple subreddits, each with 
 - **`name`**: The name of the subreddit (e.g., `mysubreddit1`, `mysubreddit2`).
 - **`rss_feeds`**: A list of RSS feed configurations for the subreddit.
   - **`urls`**: A list of URLs for the RSS feeds.
-  - **`check_interval`**: The interval (in minutes) at which the feed should be checked.
+  - **`check_interval`**: The interval (in seconds) at which the feed should be checked.
   - **`flair`** (optional): The flair to apply when posting content from this feed.
 
 ### Example Breakdown:
@@ -45,7 +45,7 @@ For `mysubreddit1`, there are two RSS feeds:
 1. The first feed checks two URLs (`feed1.rss`, `feed2.rss`) every 60 minutes and applies the flair `"Flair"`.
 2. The second feed checks one URL (`feed3.rss`) every 120 minutes.
 
-For `mysubreddit2`, there is one RSS feed that checks two URLs (`feed4.rss`, `feed5.rss`) every 180 minutes.
+For `mysubreddit2`, there is one RSS feed that checks two URLs (`feed4.rss`, `feed5.rss`) every 4 hours.
 
 ## Credentials
 
