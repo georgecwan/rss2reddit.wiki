@@ -7,7 +7,7 @@ This page provides an overview of the configuration options available in the `co
 
 ## Subreddits
 
-The `subreddits` section allows you to configure multiple subreddits, each with its own set of RSS feeds. Each subreddit has the following fields:
+The `subreddits` section allows you to configure multiple subreddits, each with its own set of RSS feeds. The section is composed of a list of subreddits each with the following fields:
 
 ```yaml
 ---
@@ -32,18 +32,18 @@ The `subreddits` section allows you to configure multiple subreddits, each with 
 ```
 
 ### Fields:
-- **`name`**: The name of the subreddit (e.g., `mysubreddit1`, `mysubreddit2`).
-- **`rss_feeds`**: A list of RSS feed configurations for the subreddit.
-  - **`urls`**: A list of URLs for the RSS feeds.
-  - **`check_interval`**: The interval (in seconds) at which the feed should be checked.
-  - **`flair`** (optional): The flair to apply when posting content from this feed.
+- **`name`**: The name of the subreddit (e.g., `mysubreddit1` to refer to `r/mysubreddit1`).
+- **`rss_feeds`**: A list of RSS feed configurations for the subreddit. Each subreddit entry can have multiple feed configurations that are checked independently from one another.
+  - **`urls`**: A list of URLs of RSS feeds. The script will check one of the feeds until the feed is updated, then move onto the next URL in the list in round robin fashion.
+  - **`check_interval`**: The interval (in seconds) at which the feeds should be checked.
+  - **`flair`** (optional): The flair to apply when posting content from the feeds to the subreddit.
 
 ### Example Breakdown:
-For `mysubreddit1`, there are two RSS feeds:
-1. The first feed checks two URLs (`feed1.rss`, `feed2.rss`) every 60 minutes and applies the flair `"Flair"`.
-2. The second feed checks one URL (`feed3.rss`) every 120 minutes.
+For `mysubreddit1`, there are two lists of RSS feeds:
+1. The first list checks one of two feeds (`feed1.rss`, `feed2.rss`) every 3600 seconds (1 hour) and applies the flair `"Flair"` when posting content from the feeds. Once an update to one of the feeds is posted, the program moves to checking the other feed.
+2. The second feed checks one URL (`feed3.rss`) every 7200 seconds (2 hours). No flair is used when posting.
 
-For `mysubreddit2`, there is one RSS feed that checks two URLs (`feed4.rss`, `feed5.rss`) every 4 hours.
+For `mysubreddit2`, there is one list of two RSS feeds (`feed4.rss`, `feed5.rss`) checked every 14400 seconds (4 hours).
 
 ## Credentials
 
