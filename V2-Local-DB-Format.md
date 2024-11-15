@@ -10,7 +10,7 @@ For information on configuring and running the RSS2Reddit script, check out the 
     "update_list": [
       {
         "update_time": 1731390957,
-        "update_index": 2,
+        "update_index": 1,
         "listening": false
       }
     ],
