@@ -21,4 +21,12 @@ client_secret: client_secret
 ```
 ## Credentials
 
+The first section of the YAML file stores the credentials needed for the program to connect to the Reddit API and have the necessary permissions to post on your account.
+
+### Fields:
+- **`user`**: The username of the Reddit account.
+- **`password`**: The password of the Reddit account.
+- **`client_id`**: The client ID of the registered Reddit application.
+- **`client_secret`**: The client secret of the registered Reddit application.
+
 ## Subreddits
