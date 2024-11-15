@@ -121,6 +121,5 @@ Here’s an example of how this structure might look when tracking multiple subr
 ```
 
 ## Notes:
-- The keys at the root level (e.g. `"AskReddit"`, `"worldnews"`) are dynamic and represent different subreddits.
-- Each subreddit can have its own set of updates and RSS feeds.
+- Each subreddit has its own independent set of update and RSS feed data.
 - The structure inside each subreddit object remains consistent across different subreddits.
