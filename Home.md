@@ -6,5 +6,6 @@ Welcome to the RSS2Reddit wiki!
 * [[V1.0.0 | V1.0.0 Usage Instructions]]
 
 ## Config Documentation
+- [[V3 | V3 Config Documentation]]
 - [[V2 | V2 Config Documentation]]
 - [[V1 | V1 Config Documentation]]
