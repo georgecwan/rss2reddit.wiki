@@ -7,7 +7,7 @@ This page provides an overview of the configuration options available in the `co
   - **`feeds`**: A list of RSS feed details. The program will check one of the feeds until the feed is updated, then move on to the next URL in the list in a round-robin fashion.
     - **`url`**: The URL of an individual RSS feed.
     - **`block`** (optional): A list of blocked words. Items from the RSS feed will not be posted if they contain any of the words in this list. Blocked words are case-insensitive but space-sensitive and punctuation-sensitive.
-  - **`check_interval`**: How long (in seconds) the program waits before checking the feed for updates.
+  - **`check_interval`**: How long (in seconds) the program waits before listening for new content to post.
   - **`flair`** (optional): The flair to apply when posting content from the feeds to the subreddit.
 
 ## Example Configuration
