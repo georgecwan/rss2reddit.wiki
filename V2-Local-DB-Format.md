@@ -1,6 +1,6 @@
 #### The information on this page is only for developer use.
 
-For information on configuring and running the RSS2Reddit script, check out the [[ usage instructions | V2.0.0 Usage Instructions]]. The `db.json` files are not meant to be directly edited.
+For information on configuring and running the RSS2Reddit script, check out the [[ usage instructions | V2.0 Usage Instructions]]. The `db.json` files are not meant to be directly edited.
 
 ## Overview
 The JSON file stores information about multiple subreddits, where each key at the root level represents a subreddit name. For each subreddit, there are two main components:
