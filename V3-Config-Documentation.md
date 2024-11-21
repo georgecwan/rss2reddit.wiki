@@ -39,8 +39,8 @@ Here is an example of a typical `config.yaml`.
 ## Example Breakdown:
 
 For `mysubreddit1`, there are two cycles of RSS feeds:
-1. The first cycle contains two feeds: `feed1.rss` and `feed2.rss`. Every 3600 seconds (1 hour), it checks one of the feeds for an update and posts new content with the flair `"Flair"`. Once an update to one of the feeds is posted, the program starts listening for updates in the other feed instead.
+1. The first cycle contains two feeds: `feed1.rss` and `feed2.rss`. At any one time, the program will be listening to one of the two feeds and attempting to create posts with the flair `"Flair"` for any new content it detects in the feed being listened to. After posting content from one of the feeds, the program waits 3600 seconds (1 hour) before beginning to listen for updates in the other feed.
     - If the title of the update to `feed1.rss` contains the words "item1" or "item2", the content will not be posted and the program will not switch to listening to the next feed.
-2. The second feed checks one URL (`feed3.rss`) every 7200 seconds (2 hours). No flair is used when posting.
+2. The second feed checks one URL (`feed3.rss`), waiting 7200 seconds (2 hours) after posting before the program begins listening for new content to post. No flair is used when posting.
 
-For `mysubreddit2`, there is one cycle of two RSS feeds (`feed4.rss`, `feed5.rss`) checked every 14400 seconds (4 hours).
+For `mysubreddit2`, there is one cycle of two RSS feeds (`feed4.rss`, `feed5.rss`). The program waits 14400 seconds (4 hours) after posting from one of the feeds before beginning to listen to the other feed.
