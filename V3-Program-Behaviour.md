@@ -6,7 +6,7 @@ For a short outline of the user-configurable options, check out the [[config.yam
 
 ## Table of Contents
 
-- [Title Similarity Checking](#title-similarity-checking]
+- [Title Similarity Checking](#title-similarity-checking)
 - [Blocklist](#blocklist)
 - [Discord Notifications](#discord-notifications)
 - [Logging](#logging)
