@@ -1,0 +1,1 @@
+The DB format in v3 has not changed from v2. Please see the [[v2 docs | V2 Local DB Format]].
