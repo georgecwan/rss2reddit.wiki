@@ -1,4 +1,4 @@
-This page provides an overview of the configuration options available in the `config.yaml` file. As of v3.0.0, the "Credentials" document has been moved to the `.env` file. For information on the fields within the `.env` file, see the [[V3 Instructions | V3.0.0 Usage Instructions]]. For more information on how the parameters below affect program behaviour, see [[this page | V3 Program Behaviour]]. For help writing YAML files, try the linked resources at the bottom of this page.
+This page provides an overview of the configuration options available in the `config.yaml` file. As of v3.0.0, the "Credentials" document has been moved to the `.env` file. For information on the fields within the `.env` file, see the [[V3 Instructions | V3.0 Usage Instructions]]. For more information on how the parameters below affect program behaviour, see [[this page | V3 Program Behaviour]]. For help writing YAML files, try the linked resources at the bottom of this page.
 
 ## Fields:
 
