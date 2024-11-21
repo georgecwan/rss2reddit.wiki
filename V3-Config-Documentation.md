@@ -1,4 +1,4 @@
-This page provides an overview of the configuration options available in the `config.yaml` file. As of v3.0.0, the "Credentials" document has been moved to the `.env` file. For information on the fields within the `.env` file, see the [[V3 Instructions | V3.0.0 Usage Instructions]]. For more information on how the parameters below affect program behaviour, see [[this page | V3 Program Behaviour]].
+This page provides an overview of the configuration options available in the `config.yaml` file. As of v3.0.0, the "Credentials" document has been moved to the `.env` file. For information on the fields within the `.env` file, see the [[V3 Instructions | V3.0.0 Usage Instructions]]. For more information on how the parameters below affect program behaviour, see [[this page | V3 Program Behaviour]]. For help writing YAML files, try the linked resources at the bottom of this page.
 
 ## Fields:
 
@@ -44,3 +44,9 @@ For `mysubreddit1`, there are two cycles of RSS feeds:
 2. The second feed checks one URL (`feed3.rss`), waiting 7200 seconds (2 hours) after posting before the program begins listening for new content to post. No flair is used when posting.
 
 For `mysubreddit2`, there is one cycle of two RSS feeds (`feed4.rss`, `feed5.rss`). The program waits 14400 seconds (4 hours) after posting from one of the feeds before beginning to listen to the other feed.
+
+## Helpful Links
+
+- [YAML Tutorial: Everything You Need to Get Started in Minutes
+](https://www.cloudbees.com/blog/yaml-tutorial-everything-you-need-get-started)
+- [YAML Tutorial : A Complete Language Guide with Examples](https://spacelift.io/blog/yaml)
