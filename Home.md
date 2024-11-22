@@ -1,9 +1,10 @@
 Welcome to the RSS2Reddit wiki!
 
 ## Usage Instructions
-* [[V2.0.0 | V2.0 Usage Instructions]]
-* [[V1.1.0 | V1.1 Usage Instructions]]
-* [[V1.0.0 | V1.0 Usage Instructions]]
+- [[V3.0.0 | V3.0 Usage Instructions]]
+- [[V2.0.0 | V2.0 Usage Instructions]]
+- [[V1.1.0 | V1.1 Usage Instructions]]
+- [[V1.0.0 | V1.0 Usage Instructions]]
 
 ## Config Documentation
 - [[V3 | V3 Config Documentation]]
